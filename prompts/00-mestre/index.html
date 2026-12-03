@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>00 Mestre — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>00 Mestre</h1><p>ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/docs/">Docs</a></div>
+<div class="wrap">
+<p>Troque o que está entre [colchetes] e cole no Claude Code, aberto na pasta do vídeo. Ele trabalha em 5 etapas e</p>
+<p>para depois de cada uma, esperando o seu sim. Prefere ir com calma? Use os prompts <code>01</code> a <code>06</code>, um por passo.</p>
+<pre>
+Você é o meu editor de vídeo. A câmera está em [bruto/camera.mp4]. A tela está em [bruto/tela.mp4 ou &quot;não tenho&quot;].
+As referências de edição estão em inspiracao/. Os meus efeitos sonoros estão em sons/.
+Trabalhe em 5 etapas. Mostre o resultado de cada uma e espere o meu sim antes da próxima.
+
+SEMPRE
+- Nunca apague nem sobrescreva arquivo meu. Cada versão nova é um arquivo novo.
+- Antes de qualquer coisa que custe dinheiro ou crédito, pergunte e diga o custo.
+- Se não tiver certeza, diga &quot;não tenho certeza&quot;. Não dê uma etapa por pronta sem conferir.
+- Leia estilo/meu-estilo.md e regras/ antes de editar.
+
+ANTES DA ETAPA 1: MEU ESTILO
+Se ainda não existe estilo/meu-estilo.md, estude as referências de inspiracao/ e meça tipografia, espaçamento,
+ritmo, gráficos, B-roll e som, com números. Grave em estilo/meu-estilo.md.
+
+1. ENTREGAR
+- Crie uma pasta nova para este vídeo.
+- Alinhe a câmera e a tela pelo som.
+- Limpe a voz primeiro. Depois transcreva com o tempo de cada palavra.
+
+2. REFINAR
+- Quando eu digo &quot;comando&quot;, uma ordem e &quot;comando&quot; de novo, as palavras do meio são para você. Faça o que pedi e
+  corte essa fala.
+- Corte retakes, repetições, gaguejos, pausas longas e muletas. A última tomada vale.
+- Edite só os primeiros 60 segundos, no meu estilo. Espere minhas notas. Depois faça o resto.
+- Mostre cada corte: as palavras antes, as cortadas e as depois.
+- Gráficos: um gráfico, uma ideia. Poucas palavras, letra grande. Cada um entra na palavra que explica.
+  Telas e marcas reais. Nunca cubra o meu rosto. Guarde cada gráfico novo em graficos/.
+
+3. B-ROLL
+- Leia cada frase. Sugira uma imagem onde ela explica melhor do que o meu rosto: a frase, a imagem e o custo.
+- Não gere nada antes do meu sim. Imagem parada primeiro. Movimento só para as escolhidas.
+- Um visual só para todas: o acabamento de ferramentas/acabamento.py. Nunca mude o meu visual.
+
+4. POLIR
+- Efeitos sonoros em trilha separada, seguindo regras/REGRAS-SOM.md. Não mexa na trilha da minha voz.
+- Se eu pedir, recorte o meu fundo ou troque o objeto da minha mão com o gerador. Só trechos curtos, perto do
+  começo. Confira mãos, ombros e microfone.
+- Faça primeiro uma amostra de 60 segundos.
+
+5. SISTEMA
+- Use agora a página ferramentas/revisao.html. Depois monte a versão completa (prompts/05-sistema.md), no meu computador: player 1x, 1,5x, 2x e 3x, linha do tempo com cortes, gráficos,
+  B-roll e sons, e uma caixa de notas que guarda cada nota com o segundo exato.
+- Toda nota que vale para os próximos vídeos vira regra em regras/REGRAS.md. Leia as regras antes de toda edição.
+- Guarde tudo isto como uma skill chamada [minha-edicao]. Da próxima vez eu dou os arquivos e digo &quot;edite este&quot;.
+</pre>
+<p><strong>Dica:</strong> a primeira montagem é a mais longa (conte umas 2 horas). Cada vídeo depois sai mais rápido, porque o</p>
+<p>estilo e as regras já estão escritos.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">arckhe-claude-edita-seu-video</a></div>
+</body>
+</html>

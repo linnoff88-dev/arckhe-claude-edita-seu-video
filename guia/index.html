@@ -1,43 +1,44 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Claude edita seu vídeo: você grava, o Claude edita no seu estilo</title>
 <meta content="Kit grátis: você entrega o vídeo bruto e o Claude Code edita no seu estilo, com cortes, gráficos, imagens de apoio e som. Cada correção vira regra, e o próximo vídeo sai mais rápido." name="description"/>
 <meta content="Claude edita seu vídeo: você grava, o Claude edita no seu estilo" property="og:title"/>
-<meta content="A edição come a sua semana. Entregue o bruto e receba editado do seu jeito. Kit grátis no inema.club." property="og:description"/>
-<meta content="https://inematds.github.io/claude-edita-seu-video/guia/assets/banner.jpg" property="og:image"/>
-<link href="https://inematds.github.io/claude-edita-seu-video/guia/" hreflang="pt-BR" rel="alternate"/>
-<link href="https://inematds.github.io/claude-edita-seu-video/guia/en/" hreflang="en" rel="alternate"/>
-<link href="https://inematds.github.io/claude-edita-seu-video/guia/es/" hreflang="es" rel="alternate"/>
-<link href="https://inematds.github.io/claude-edita-seu-video/guia/" hreflang="x-default" rel="alternate"/>
+<meta content="A edição come a sua semana. Entregue o bruto e receba editado do seu jeito. Kit grátis no https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video." property="og:description"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/../capa/capa.png" property="og:image"/>
+<link href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/" hreflang="pt-BR" rel="alternate"/>
+<link href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/en/" hreflang="en" rel="alternate"/>
+<link href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/es/" hreflang="es" rel="alternate"/>
+<link href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/" hreflang="x-default" rel="alternate"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
   .mut{color:var(--mut)} .amb{color:var(--amb)}
@@ -47,8 +48,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:0;cursor:pointer;font-size:1rem}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1420px){nav .links a.opt{display:none}}
   @media(min-width:1421px){nav .wrap{max-width:1400px}}
@@ -115,18 +116,18 @@
   @media(max-width:540px){.passo{grid-template-columns:1fr}}
   /* linha do tempo */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
-  .tl .h{display:inline-block;font:700 .8rem Sora,sans-serif;color:#1a1206;background:var(--fill);border-radius:6px;padding:.05em .5em;margin-right:.4em}
+  .tl .h{display:inline-block;font:700 .8rem Sora,sans-serif;color:#0a0a14;background:var(--fill);border-radius:6px;padding:.05em .5em;margin-right:.4em}
   .prova .rod{font-size:.88rem;color:var(--mut);margin-top:14px}
   /* checklist */
   .ck label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer;color:var(--mut);font-size:.95rem}
-  .ck input{accent-color:#FACC15;width:18px;height:18px;margin:3px 0 0;flex:none;cursor:pointer}
+  .ck input{accent-color:#6C67BD;width:18px;height:18px;margin:3px 0 0;flex:none;cursor:pointer}
   .ck input:checked+span{color:var(--txt)}
   .ck-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:16px}
   .antes-depois{margin:20px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
@@ -140,9 +141,9 @@
 <a class="brand" href="#top"><span class="emoji">🎬</span> Claude edita seu vídeo</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#explicado">O ganho</a>
@@ -154,7 +155,7 @@
 <a class="sec" href="#prova">A prova</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/inematds/claude-edita-seu-video" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 
@@ -163,13 +164,13 @@
 <div class="wrap hero2">
 <div class="h-top"><span class="chip">Kit grátis · para quem grava vídeo · roda no Claude Code</span>
 <h1>A edição come a sua semana. Com o <span class="amb">Claude edita seu vídeo</span>, você grava e o Claude edita no seu estilo.</h1></div>
-<figure class="f1"><img alt="Câmera de cinema num carrinho de trilho e um monitor num estúdio de gravação" src="assets/hero.jpg"/></figure>
+<figure class="f1"><img alt="Câmera de carckhe num carrinho de trilho e um monitor num estúdio de gravação" src="assets/hero.jpg"/></figure>
 <div class="h-bot"><p class="lead">Você entrega o vídeo bruto e recebe editado do seu jeito: cortes, gráficos, imagens de apoio e som. E cada correção que você faz vira regra escrita, então o próximo vídeo sai mais rápido do que o anterior.</p>
 <div class="cta">
 <a class="btn" href="#explicado">O que você ganha</a>
 <a class="btn ghost" href="#comecar">Como começar</a>
 </div></div>
-<figure class="f2"><img alt="Claude edita seu vídeo: você grava, ele edita no seu estilo, e cada correção vira regra" src="assets/banner.jpg"/></figure>
+<figure class="f2"><img alt="Claude edita seu vídeo: você grava, ele edita no seu estilo, e cada correção vira regra" src="../capa/capa.png"/></figure>
 </div>
 </header>
 
@@ -237,7 +238,7 @@
 <section id="como"><div class="wrap">
 <span class="chip">Como funciona</span>
 <h2>Cinco passos, <span class="amb">sem jargão</span></h2>
-<figure style="margin:18px 0 22px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Claude edita seu vídeo em 5 passos: seu estilo em números, só 1 minuto primeiro, imagens que você aprova, comentário no tempo exato, som e voz no ponto, cada correção vira regra" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
+<figure style="margin:18px 0 22px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Claude edita seu vídeo em 5 passos: seu estilo em números, só 1 minuto primeiro, imagens que você aprova, comentário no tempo exato, som e voz no ponto, cada correção vira regra" loading="lazy" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 
 <div class="passo"><div class="n">1</div><div>
 <h3>Seu estilo, escrito em números</h3>
@@ -334,7 +335,7 @@ ritmo, gráficos, B-roll e som, com números. Grave em estilo/meu-estilo.md.
 - Guarde tudo isto como uma skill chamada [minha-edicao]. Da próxima vez eu dou os arquivos e digo "edite este".</pre>
 <button class="btn copiar" data-alvo="mestreTxt" style="margin-top:10px" type="button">Copiar o prompt</button>
 </div>
-<p class="fonte">O mesmo texto no GitHub: <a href="https://github.com/inematds/claude-edita-seu-video/blob/main/prompts/00-mestre.md" rel="noopener" target="_blank">prompts/00-mestre.md</a>.</p>
+<p class="fonte">O mesmo texto no GitHub: <a href="https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video/blob/main/prompts/00-mestre.md" rel="noopener" target="_blank">prompts/00-mestre.md</a>.</p>
 </div></section>
 
 <section id="comecar"><div class="wrap">
@@ -349,7 +350,7 @@ ritmo, gráficos, B-roll e som, com números. Grave em estilo/meu-estilo.md.
 <div class="card" style="margin-top:16px"><h3>🧰 Ainda não tem o Claude Code?</h3><p>É um assistente que você instala uma vez no computador (Windows ou Mac) e que vem com a assinatura paga do Claude. A página dele tem o botão de baixar e o passo a passo: <a href="https://claude.com/product/claude-code" rel="noopener" target="_blank">Claude Code</a>.</p></div>
 <p class="mut" style="margin-top:20px">Não precisa entender o texto abaixo: ele é para a IA. Copie e cole.</p>
 <div class="pedido" style="margin-top:8px">
-<pre id="pedidoTxt">Leia o kit "Claude edita seu vídeo" em https://github.com/inematds/claude-edita-seu-video
+<pre id="pedidoTxt">Leia o kit "Claude edita seu vídeo" em https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video
 (README, CLAUDE.md, prompts/ e ferramentas/).
 1. Copie para esta pasta o CLAUDE.md, a pasta regras/ e a pasta ferramentas/.
    Se faltar alguma ferramenta no meu computador, me diga qual e para quê antes de instalar.
@@ -361,11 +362,11 @@ Não edite nada até eu mandar.</pre>
 </div>
 <div class="grid g2" style="margin-top:16px">
 <div class="card"><h3>🌐 Quer só usar, sem instalar nada?</h3><p>Não há versão online. O kit trabalha no seu computador, com os seus vídeos, porque é lá que estão o bruto, as referências e a sua biblioteca de sons.</p></div>
-<div class="card"><h3>⬇️ Onde baixar o programa?</h3><p>Não tem instalador: o kit é uma pasta pequena, com os pedidos de cada passo, a página de revisão e três ferramentas pequenas (uma acha as suas ordens faladas, uma corta as pausas, uma dá o acabamento às imagens de apoio). O pedido acima já manda o Claude baixar. Se quiser os arquivos:</p><p><a class="btn ghost" href="https://github.com/inematds/claude-edita-seu-video/archive/refs/heads/main.zip">Baixar o kit (ZIP)</a></p></div>
+<div class="card"><h3>⬇️ Onde baixar o programa?</h3><p>Não tem instalador: o kit é uma pasta pequena, com os pedidos de cada passo, a página de revisão e três ferramentas pequenas (uma acha as suas ordens faladas, uma corta as pausas, uma dá o acabamento às imagens de apoio). O pedido acima já manda o Claude baixar. Se quiser os arquivos:</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video/archive/refs/heads/main.zip">Baixar o kit (ZIP)</a></p></div>
 </div>
 <div class="grid g2" style="margin-top:16px">
 <div class="card"><h3>🔒 E os meus vídeos?</h3><p>O vídeo fica no seu computador. Mas o que o Claude lê para editar (a transcrição da fala, os quadros que ele olha) passa pelo serviço do Claude. Se o vídeo for sigiloso, leve isso em conta.</p></div>
-<div class="card"><h3>🛠️ É técnico e prefere fazer à mão?</h3><p>Os comandos, as ferramentas, os pré-requisitos e os testes estão no README do GitHub.</p><p><a class="btn ghost" href="https://github.com/inematds/claude-edita-seu-video#instalação-técnica" rel="noopener" target="_blank">Ver a instalação técnica</a></p></div>
+<div class="card"><h3>🛠️ É técnico e prefere fazer à mão?</h3><p>Os comandos, as ferramentas, os pré-requisitos e os testes estão no README do GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video#instalação-técnica" rel="noopener" target="_blank">Ver a instalação técnica</a></p></div>
 </div>
 </div></section>
 
@@ -423,7 +424,7 @@ Não edite nada até eu mandar.</pre>
 <li><b>Por que cortou pouco?</b><br/><span class="mut">O vídeo do teste era de um avatar, e voz de avatar quase não tem pausa. Numa gravação de câmera, com hesitações e respirações, sobra bem mais para cortar.</span></li>
 <li><b>O que a prova mostra.</b><br/><span class="mut">Que o caminho fala → trechos → vídeo cortado funciona sozinho. O estilo, as imagens e o som dependem das suas referências e das suas aprovações.</span></li>
 </ol>
-<p class="rod">Os detalhes da prova estão em <a href="https://github.com/inematds/claude-edita-seu-video/blob/main/exemplos/prova-real.md" rel="noopener" target="_blank">exemplos/prova-real.md</a>.</p>
+<p class="rod">Os detalhes da prova estão em <a href="https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video/blob/main/exemplos/prova-real.md" rel="noopener" target="_blank">exemplos/prova-real.md</a>.</p>
 </div>
 </div></section>
 
@@ -439,16 +440,16 @@ Não edite nada até eu mandar.</pre>
 <div class="card"><h3>Serve para vídeo vertical das redes?</h3><p>Serve. É o mesmo sistema, com um caderno de regras próprio para o vertical, que já vem no kit: rosto em cima ou embaixo, texto no centro, até 60 segundos.</p></div>
 <div class="card"><h3>E se eu não tiver referências?</h3><p>Escolha vídeos de qualquer assunto cuja edição você gosta. O que conta é o ritmo, o texto na tela e o som, não o tema.</p></div>
 </div>
-<p class="fonte" style="margin-top:22px">E você: quantas horas da sua semana a edição come hoje? O kit está grátis no inema.club, direto na internet.</p>
+<p class="fonte" style="margin-top:22px">E você: quantas horas da sua semana a edição come hoje? O kit está grátis no https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video, direto na internet.</p>
 </div></section>
 </main>
 
 <footer>
 <div class="wrap">
 <div class="pill">Kit grátis</div><div class="pill">Roda no Claude Code</div><div class="pill">PT · EN · ES</div>
-<p style="margin-top:18px">Claude edita seu vídeo · kit do INEMA · grátis no inema.club, direto na internet ·
-      <a href="https://github.com/inematds/claude-edita-seu-video">inematds/claude-edita-seu-video</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+<p style="margin-top:18px">Claude edita seu vídeo · kit do ARCKHÉ AI · grátis no https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video, direto na internet ·
+      <a href="https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video">linnoff88-dev/claude-edita-seu-video</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>

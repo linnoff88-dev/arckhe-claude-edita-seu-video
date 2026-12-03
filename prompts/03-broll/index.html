@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03 Broll — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>03 Broll</h1><p>ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/docs/">Docs</a></div>
+<div class="wrap">
+<p>B-roll é a imagem de apoio que aparece enquanto você fala (a mão no café, a estrada, o cartão na mesa).</p>
+<p>O Claude lê cada frase, propõe a imagem certa e só gera o que você aprovar.</p>
+<p>Serve <strong>qualquer gerador de imagem ou vídeo que você já usa</strong> (conectado ao Claude ou pelo site dele, baixando o</p>
+<p>arquivo para <code>broll/</code>). O kit não depende de nenhum.</p>
+<h2>Como funciona</h2>
+<p>1. O Claude lê cada frase da edição.</p>
+<p>2. Propõe as ideias primeiro, como cartões: a frase, a imagem, o custo. Nada é gerado ainda.</p>
+<p>3. Você escolhe <strong>um visual só</strong> para o vídeo inteiro.</p>
+<p>4. Para cada ideia aprovada, ele faz <strong>uma imagem parada</strong>.</p>
+<p>5. Você escolhe as vencedoras. <strong>Só elas ganham movimento.</strong></p>
+<p>6. Cada imagem entra nas palavras exatas que ela explica.</p>
+<h2>Ideias primeiro, sem gastar</h2>
+<pre>
+Leia cada frase da minha edição (transcricao.json) e estilo/meu-estilo.md.
+Ache as frases em que uma imagem explica melhor do que o meu rosto.
+Para cada uma me dê: a frase, a imagem em uma linha (o que se vê, a câmera, a luz), o tempo em que ela entra
+(3 a 5 s) e o custo como imagem parada e como clipe, no meu gerador.
+Não gere nada. Espere.
+Quando eu disser sim a uma ideia: faça UMA imagem parada.
+Quando eu escolher uma vencedora: dê movimento a ela, 5 segundos, câmera lenta.
+Diga o saldo antes e depois de cada etapa.
+Grave broll/lista.json (tempo, arquivo, pedido usado).
+</pre>
+<p><strong>Por que imagem parada primeiro:</strong> um clipe de vídeo custa muitas vezes mais que uma imagem, e a maioria das</p>
+<p>ideias não fica no corte final. Peça a imagem em palavras simples, como "um cartão desliza pela mesa até o</p>
+<p>notebook". A imagem pode ter você.</p>
+<h2>Um visual só: o acabamento &quot;papel&quot;</h2>
+<p>Um visual igual em todas as imagens faz o vídeo parecer uma peça só. O acabamento vale só para o B-roll; você</p>
+<p>continua como é.</p>
+<p><strong>1. Peça ao gerador uma imagem simples e real</strong> (não peça papel nem moldura; isso o código põe):</p>
+<pre>
+Imagem parada:
+[ASSUNTO], sobre uma mesa de madeira, uma luz quente vindo de cima à esquerda, luz baixa, sombras suaves e
+profundas, cores quentes e contidas, assunto no terço do meio, espaço escuro em volta, foto 35 mm,
+fundo desfocado, sem texto, sem moldura, imagem inteira.
+
+Movimento (só para a vencedora):
+aproximação lenta, 5 segundos, quase parado, luz quente, poeira na luz, sem tremer.
+</pre>
+<p><strong>2. Dê o acabamento em código, sem crédito:</strong></p>
+<pre>
+python3 ferramentas/acabamento.py broll/cafe.jpg broll/cafe-papel.jpg --textura papel.jpg
+python3 ferramentas/acabamento.py broll/cafe.mp4 broll/cafe-papel.mp4 --textura papel.jpg
+</pre>
+<p>Ele faz as 5 camadas: menos cor com tom quente e pretos levantados → textura de papel por cima (opcional: uma foto</p>
+<p>ou scan de uma folha de papel) → bordas desfocadas → bordas escurecidas → um pouco de grão. Ajuste com <code>--cor</code>,</p>
+<p><code>--quente</code>, <code>--desfoque</code>, <code>--vinheta</code> e <code>--grao</code>, e grave os valores que você gostou em <code>estilo/meu-estilo.md</code>.</p>
+<p><strong>A regra:</strong> toda imagem de apoio explica a frase em que está.</p>
+<p><strong>O que dá errado:</strong> fazer os clipes primeiro. Custam muito mais e a maioria não entra.</p>
+<h2>Trocar o fundo</h2>
+<p>Ele recorta você e põe outro cenário, sem tela verde. Funciona em trechos curtos, de segundos, não num vídeo</p>
+<p>inteiro. Use no começo, onde segurar a atenção mais importa. Como conferir o recorte: <code>prompts/04-polir.md</code>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">arckhe-claude-edita-seu-video</a></div>
+</body>
+</html>

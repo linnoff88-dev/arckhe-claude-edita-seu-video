@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04 Polir — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>04 Polir</h1><p>ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/docs/">Docs</a></div>
+<div class="wrap">
+<p>Polir é a última etapa, e só nos trechos que ficam.</p>
+<h2>Comentários no segundo exato</h2>
+<p>Revisar falando "lá pelo meio, sabe aquela parte…" não funciona. Abra <code>ferramentas/revisao.html</code> no navegador</p>
+<p>(é um arquivo, não precisa de internet), abra o vídeo, assista em <strong>2× ou 3×</strong> e, onde quiser mudar, aperte <strong>C</strong> e</p>
+<p>escreva. Cada comentário fica com o tempo. No fim, "Baixar para o Claude (.json)".</p>
+<pre>
+Em revisao/ está o arquivo de comentários (.json) da página de revisão. Cada comentário tem o tempo.
+1. Para cada comentário: diga o que vai mudar, faça, e marque como feito.
+2. Se um comentário for gosto geral (não só aquele ponto), proponha uma regra para regras/REGRAS.md.
+3. Me entregue o vídeo novo e a lista do que mudou.
+</pre>
+<h2>Voz</h2>
+<p>Antes dos efeitos, acerte a voz: se tem ruído ou eco, passe num limpador de voz (há serviços com algumas horas</p>
+<p>grátis); depois normalize para -14 LUFS e pico de -1 dBTP (ffmpeg <code>loudnorm</code>, duas passadas). As pessoas perdoam</p>
+<p>imagem simples; não perdoam áudio ruim. Os efeitos, depois, <strong>não mexem</strong> nessa trilha.</p>
+<h2>Efeitos sonoros, com regra</h2>
+<p>Pôr efeito em todo gráfico e em todo corte deixa o vídeo com cara de barato. O kit traz 14 regras e uma tabela de</p>
+<p>"qual som para qual momento" em <code>regras/REGRAS-SOM.md</code>. O caminho é listar todos os momentos possíveis e depois</p>
+<p><strong>tirar</strong> a maioria.</p>
+<pre>
+Ponha efeitos sonoros nos trechos que eu aprovei. Meus sons estão em sons/. Siga regras/REGRAS-SOM.md.
+1. Primeiro liste os sons da pasta: nome, tipo, duração e volume. Não toque nenhum.
+2. Liste todos os momentos que poderiam ter som. Depois tire a maioria com as regras.
+3. Me entregue dois arquivos: o vídeo limpo e o vídeo com sons. E a lista: tempo, som, nível, motivo.
+   Diga o que você tirou e por quê.
+4. Faça primeiro uma amostra de 60 segundos. Eu escuto e digo sim.
+</pre>
+<p><strong>O que dá errado:</strong> um som em cada gráfico e em cada corte.</p>
+<p><strong>Biblioteca de sons:</strong> baixe uma vez os efeitos que combinam com você (de um banco de efeitos que você assina ou</p>
+<p>gratuito) e guarde em <code>sons/</code> com nomes claros (<code>whoosh-suave.wav</code>, <code>toque-papel.wav</code>, <code>caneta.wav</code>).</p>
+<h2>Recorte e troca de fundo (opcional)</h2>
+<p>O gerador que você usa recorta você do fundo; o Claude confere o recorte e põe você em outro cenário. Cada cenário</p>
+<p>é uma imagem parada, descrita em uma linha. Use em trechos curtos, perto do começo.</p>
+<pre>
+Confira o recorte antes de renderizar.
+1. Mostre 5 quadros sobre fundo cinza: a borda do boné ou do cabelo, os dois ombros, as mãos, um movimento
+   rápido e um quadro com a mão perto do microfone.
+2. Diga cada quadro em que falta uma parte de mim ou em que estou atrás do microfone.
+3. Se faltar algo, faça um segundo recorte e junte os dois. Guarde todas as versões anteriores.
+4. Ponha uma luz suave atrás da minha cabeça e dos ombros em cada cenário novo.
+5. Se não ficar limpo, diga &quot;rascunho&quot; e explique por quê.
+</pre>
+<p><strong>Trocar o objeto da mão:</strong> o gerador também troca o que você segura, por poucos segundos de cada vez. Use no</p>
+<p>começo do vídeo, onde a pessoa decide se fica.</p>
+<pre>
+Pegue o trecho de [início] a [fim]. Com o meu gerador, troque o [objeto] da minha mão por [novo objeto].
+Mantenha o meu rosto, as mãos, a voz e o tempo iguais. Diga o custo antes. Mostre antes e depois.
+</pre>
+<p><strong>Grave pensando no recorte:</strong> use uma cor de roupa que não está no cenário (preto em sala escura não tem borda);</p>
+<p>uma luz atrás de você, na cabeça e nos ombros; mãos no quadro e longe do microfone; sente um palmo à frente do</p>
+<p>encosto da cadeira.</p>
+<p><strong>A regra:</strong> polir por último, e só o que fica.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">arckhe-claude-edita-seu-video</a></div>
+</body>
+</html>

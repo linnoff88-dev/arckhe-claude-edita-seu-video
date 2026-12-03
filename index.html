@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-claude-edita-seu-video — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-claude-edita-seu-video</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/">Guia</a></div>
+<div class="wrap">
+<h1>Claude edita seu vídeo</h1>
+<p><a href="capa/capa.png">![Claude edita seu vídeo</a>](https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/)</p>
+<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<p>Você grava, e a edição come a sua semana. Com o Claude, você entrega o bruto e recebe o vídeo editado **no seu</p>
+<p>estilo**: cortes, gráficos, imagens de apoio e som. Este kit é o caminho em 5 passos, com prompts prontos (e um prompt mestre com tudo), regras de som,</p>
+<p>um checklist, uma página de revisão e três ferramentas pequenas, para isso virar sistema e não começar do zero a cada vídeo.</p>
+<p>📖 Guia (landing + passo a passo): <strong>https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/</strong></p>
+<p>🎬 Vídeo: https://www.youtube.com/watch?v=OoSlNZaieuE</p>
+<h2>O que é</h2>
+<p><strong>Gravar é a parte fácil. O que come a semana é editar.</strong> Este kit gratuito ensina o Claude Code (a IA da Anthropic</p>
+<p>que trabalha dentro do seu computador) a editar os seus vídeos do seu jeito. Você mostra uns 5 vídeos cuja edição</p>
+<p>admira, ele escreve o seu estilo em números, edita primeiro só 1 minuto para você aprovar, propõe as imagens de apoio,</p>
+<p>aplica os seus comentários no segundo exato e transforma cada correção em regra. Serve para quem grava aula, para o</p>
+<p>pequeno negócio que posta vídeo e para quem cria conteúdo. Precisa de um computador, da assinatura paga do Claude e de duas ferramentas gratuitas que o Claude instala com o seu sim.</p>
+<h2>Comece colando isto no Claude Code (aberto na pasta do seu vídeo)</h2>
+<pre>
+Leia o repositório https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video (README, CLAUDE.md, prompts/ e ferramentas/).
+Copie para esta pasta o CLAUDE.md, a pasta regras/ e a pasta ferramentas/.
+Depois me guie pelo passo 0 (prompts/00-preparar.md) e pelo passo 1 (prompts/01-estilo.md): me diga o que colocar na pasta inspiracao/
+e não edite nada até eu mandar.
+</pre>
+<h2>Os 5 passos</h2>
+<table>
+<tr><th>passo</th><th>o que você faz</th><th>o que o Claude faz</th><th>prompt</th></tr>
+<tr><th>0. Preparar</th><th>monta a pasta (bruto, inspiração, sons)</th><th>confere o que falta, sem gastar crédito</th><th>`prompts/00-preparar.md`</th></tr>
+<tr><th>1. Estilo</th><th>junta ~5 vídeos cuja edição você admira</th><th>mede cortes, texto, cores e som e escreve o seu estilo em números (`estilo/meu-estilo.md`)</th><th>`prompts/01-estilo.md`</th></tr>
+<tr><th>2. 60 segundos</th><th>grava (e fala &quot;comando … comando&quot; para dar ordens)</th><th>transcreve, corta, mostra o que cortou, obedece as ordens, faz os gráficos (com biblioteca) e edita só 1 minuto; 2–3 rodadas</th><th>`prompts/02-primeiros-60s.md`</th></tr>
+<tr><th>3. B-roll</th><th>aprova a lista de imagens</th><th>propõe as ideias com o custo, faz imagem parada primeiro e movimento só nas escolhidas, com um visual só (acabamento &quot;papel&quot; em código)</th><th>`prompts/03-broll.md`</th></tr>
+<tr><th>4. Polir</th><th>comenta no tempo exato, assistindo em 2–3×</th><th>aplica cada comentário, acerta a voz, põe efeitos pelas 14 regras de som, confere o recorte</th><th>`prompts/04-polir.md`</th></tr>
+<tr><th>5. Sistema</th><th>dá as notas</th><th>transforma cada correção em regra, monta a página de revisão completa e guarda tudo numa skill</th><th>`prompts/05-sistema.md`</th></tr>
+<tr><th>Bônus: Shorts</th><th>escolhe um criador</th><th>mede o ritmo dele e corta o seu vertical assim</th><th>`prompts/06-shorts.md`</th></tr>
+</table>
+<p>Prefere um prompt só? <code>prompts/00-mestre.md</code> faz os 5 passos e para em cada um, esperando o seu sim.</p>
+<p>Para acompanhar: <a href="CHECKLIST.md"><code>CHECKLIST.md</code></a>.</p>
+<p>Serve qualquer gerador de imagem ou vídeo; o kit não depende de nenhum.</p>
+<p><strong>O que vem pronto e testado × o que o Claude constrói para você:</strong> as ferramentas <code>comandos.py</code>, <code>cortes.py</code>,</p>
+<p><code>acabamento.py</code> e a página <code>revisao.html</code> vêm prontas e têm teste. A página de revisão completa (chaves de B-roll e</p>
+<p>efeitos, linha do tempo em faixas, "pôr de volta"), a sincronia de câmera e tela, a skill e o comando único são</p>
+<p>pedidos nos prompts do passo 5: o Claude escreve no seu computador, para o seu projeto.</p>
+<h2>Prova</h2>
+<p>13 testes passando, o acabamento do B-roll aplicado numa foto e num clipe, e o corte de pausas rodado num vídeo real de 3 minutos (180,9 s → 179,6 s, arquivo gerado pelo</p>
+<p>ffmpeg). Detalhes em <a href="exemplos/prova-real.md"><code>exemplos/prova-real.md</code></a>.</p>
+<p>---</p>
+<h2>Instalação técnica</h2>
+<p><strong>Pré-requisitos:</strong> Claude Code (assinatura) · <code>ffmpeg</code> · Python 3.9+ (só biblioteca padrão) · para transcrever,</p>
+<p>um Whisper local (ex.: <code>faster-whisper</code>) ou qualquer serviço que devolva SRT/VTT ou JSON com tempo por palavra.</p>
+<pre>
+git clone https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video
+cd claude-edita-seu-video
+python3 -m unittest discover -s tests        # 13 testes
+</pre>
+<table>
+<tr><th>arquivo</th><th>o que faz</th></tr>
+<tr><th>`ferramentas/comandos.py`</th><th>acha as ordens faladas &quot;comando … comando&quot; (ou &quot;command&quot;) na transcrição, com tempo; `--json` grava a lista</th></tr>
+<tr><th>`ferramentas/cortes.py`</th><th>monta os trechos a manter (tira pausas &gt; `--pausa`, `--remover ini-fim`, `--tirar-comandos`) e imprime o comando ffmpeg (`--video --saida`)</th></tr>
+<tr><th>`ferramentas/transcricao.py`</th><th>lê JSON do Whisper (segments/words), lista de palavras, SRT ou VTT</th></tr>
+<tr><th>`ferramentas/acabamento.py`</th><th>dá a imagem ou o clipe de apoio o visual único: menos cor, tom quente, textura de papel (`--textura`), bordas desfocadas e escuras, grão</th></tr>
+<tr><th>`ferramentas/revisao.html`</th><th>página local: abre o vídeo, 1×/1,5×/2×/3×, tecla C comenta no tempo, exporta `.json` para o Claude</th></tr>
+<tr><th>`prompts/00-preparar.md`, `00-mestre.md`</th><th>o que precisa + conferência sem custo; os 5 passos num prompt só</th></tr>
+<tr><th>`prompts/01…05`, `06-shorts.md`</th><th>um prompt por passo; bônus de Shorts</th></tr>
+<tr><th>`regras/REGRAS.md`</th><th>regras de exemplo; crescem a cada vídeo</th></tr>
+<tr><th>`regras/REGRAS-SOM.md`</th><th>as 14 regras de efeito sonoro e a tabela &quot;qual som para qual momento&quot;</th></tr>
+<tr><th>`CHECKLIST.md`</th><th>uma tela para marcar cada etapa</th></tr>
+<tr><th>`regras/REGRAS-SHORTS.md`</th><th>regras de exemplo do vídeo vertical (Shorts/Reels)</th></tr>
+<tr><th>`CLAUDE.md`</th><th>manda o Claude ler estilo e regras antes de editar</th></tr>
+</table>
+<p>Exemplos:</p>
+<pre>
+python3 ferramentas/comandos.py transcricao.json
+python3 ferramentas/cortes.py transcricao.json --tirar-comandos --pausa 0.7 --video bruto.mp4 --saida cortado.mp4
+python3 ferramentas/acabamento.py broll/cafe.jpg broll/cafe-papel.jpg --textura papel.jpg
+xdg-open ferramentas/revisao.html   # ou abra o arquivo no navegador
+</pre>
+<h2>O processo, do início ao fim</h2>
+<table>
+<tr><th>#</th><th>passo</th><th>comando</th><th>quem faz</th></tr>
+<tr><th>0</th><th>preparar a pasta e conferir, sem custo</th><th>`prompts/00-preparar.md`</th><th>🧠 você + Claude</th></tr>
+<tr><th>1</th><th>estilo a partir de ~5 referências</th><th>`prompts/01-estilo.md`</th><th>🧠 você + Claude</th></tr>
+<tr><th>2</th><th>transcrever com tempo por palavra</th><th>Whisper local → `transcricao.json`</th><th>⚙️ script</th></tr>
+<tr><th>3</th><th>achar as ordens faladas</th><th>`python3 ferramentas/comandos.py transcricao.json`</th><th>⚙️ script</th></tr>
+<tr><th>4</th><th>cortar pausas e ordens</th><th>`python3 ferramentas/cortes.py … --tirar-comandos --video … --saida …`</th><th>⚙️ script</th></tr>
+<tr><th>5</th><th>editar os primeiros 60 s, 2–3 rodadas</th><th>`prompts/02-primeiros-60s.md`</th><th>🧠 você + Claude</th></tr>
+<tr><th>6</th><th>B-roll: ideias → imagem parada → movimento nas vencedoras</th><th>`prompts/03-broll.md`</th><th>🧠 você + Claude</th></tr>
+<tr><th>6b</th><th>visual único do B-roll</th><th>`python3 ferramentas/acabamento.py … --textura papel.jpg`</th><th>⚙️ script</th></tr>
+<tr><th>7</th><th>revisão com comentários no tempo</th><th>`ferramentas/revisao.html` → `.json`</th><th>🧠 você</th></tr>
+<tr><th>8</th><th>aplicar comentários, voz, efeitos pelas regras de som, recorte</th><th>`prompts/04-polir.md` + `regras/REGRAS-SOM.md`</th><th>🧠 Claude</th></tr>
+<tr><th>9</th><th>correções viram regras; página completa, skill e comando único</th><th>`prompts/05-sistema.md`</th><th>🧠 Claude</th></tr>
+<tr><th>10</th><th>Shorts no ritmo de um criador</th><th>`prompts/06-shorts.md`</th><th>🧠 você + Claude</th></tr>
+</table>
+<h2>Licença</h2>
+<p>MIT. Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video">arckhe-claude-edita-seu-video</a></div>
+</body>
+</html>

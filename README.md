@@ -1,6 +1,6 @@
 # Claude edita seu vídeo
 
-[![Claude edita seu vídeo](guia/assets/banner.jpg)](https://inematds.github.io/claude-edita-seu-video/guia/)
+[![Claude edita seu vídeo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@ Você grava, e a edição come a sua semana. Com o Claude, você entrega o bruto
 estilo**: cortes, gráficos, imagens de apoio e som. Este kit é o caminho em 5 passos, com prompts prontos (e um prompt mestre com tudo), regras de som,
 um checklist, uma página de revisão e três ferramentas pequenas, para isso virar sistema e não começar do zero a cada vídeo.
 
-📖 Guia (landing + passo a passo): **https://inematds.github.io/claude-edita-seu-video/guia/**
+📖 Guia (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=OoSlNZaieuE
 
@@ -23,7 +23,7 @@ pequeno negócio que posta vídeo e para quem cria conteúdo. Precisa de um comp
 ## Comece colando isto no Claude Code (aberto na pasta do seu vídeo)
 
 ```text
-Leia o repositório https://github.com/inematds/claude-edita-seu-video (README, CLAUDE.md, prompts/ e ferramentas/).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video (README, CLAUDE.md, prompts/ e ferramentas/).
 Copie para esta pasta o CLAUDE.md, a pasta regras/ e a pasta ferramentas/.
 Depois me guie pelo passo 0 (prompts/00-preparar.md) e pelo passo 1 (prompts/01-estilo.md): me diga o que colocar na pasta inspiracao/
 e não edite nada até eu mandar.
@@ -64,7 +64,7 @@ ffmpeg). Detalhes em [`exemplos/prova-real.md`](exemplos/prova-real.md).
 um Whisper local (ex.: `faster-whisper`) ou qualquer serviço que devolva SRT/VTT ou JSON com tempo por palavra.
 
 ```bash
-git clone https://github.com/inematds/claude-edita-seu-video
+git clone https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video
 cd claude-edita-seu-video
 python3 -m unittest discover -s tests        # 13 testes
 ```
@@ -112,4 +112,4 @@ xdg-open ferramentas/revisao.html   # ou abra o arquivo no navegador
 
 ## Licença
 
-MIT. Projetos e cursos gratuitos: https://inema.club
+MIT. Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video

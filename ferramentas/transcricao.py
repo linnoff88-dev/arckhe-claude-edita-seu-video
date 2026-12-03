@@ -1,7 +1,7 @@
 """Leitura de transcrição com tempo por palavra (ou por trecho).
 
 Aceita:
-- JSON do Whisper/faster-whisper/inemavox: {"segments":[{"start","end","text","words":[{"word","start","end"}]}]}
+- JSON do Whisper/faster-whisper/arckhevox: {"segments":[{"start","end","text","words":[{"word","start","end"}]}]}
 - lista JSON de palavras: [{"word"|"text", "start", "end"}]
 - SRT ou VTT (tempo por trecho; as palavras recebem tempo repartido dentro do trecho)
 

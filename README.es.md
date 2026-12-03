@@ -1,6 +1,6 @@
 # Claude edita tu video
 
-[![Claude edita tu video](guia/assets/banner-es.jpg)](https://inematds.github.io/claude-edita-seu-video/guia/es/)
+[![Claude edita tu video](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@ Tú grabas, y la edición se come tu semana. Con Claude, entregas el material en
 estilo**: cortes, gráficos, imágenes de apoyo y sonido. Este kit es el camino en 5 pasos, con prompts listos (y un prompt maestro con todo), reglas de sonido,
 un checklist, una página de revisión y tres herramientas pequeñas, para que esto se vuelva un sistema y no empieces de cero en cada video.
 
-📖 Guía (landing + paso a paso): **https://inematds.github.io/claude-edita-seu-video/guia/es/**
+📖 Guía (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=OoSlNZaieuE
 
@@ -23,7 +23,7 @@ pequeño negocio que publica videos y para quien crea contenido. Necesitas una c
 ## Empieza pegando esto en Claude Code (abierto en la carpeta de tu video)
 
 ```text
-Lee el repositorio https://github.com/inematds/claude-edita-seu-video (README, CLAUDE.md, prompts/ y ferramentas/).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video (README, CLAUDE.md, prompts/ y ferramentas/).
 Copia en esta carpeta el CLAUDE.md, la carpeta regras/ y la carpeta ferramentas/.
 Después guíame por el paso 0 (prompts/00-preparar.md) y por el paso 1 (prompts/01-estilo.md): dime qué poner en la carpeta inspiracao/
 y no edites nada hasta que yo te lo pida.
@@ -65,7 +65,7 @@ ffmpeg). Detalles en [`exemplos/prova-real.md`](exemplos/prova-real.md) (en port
 un Whisper local (ej.: `faster-whisper`) o cualquier servicio que devuelva SRT/VTT o JSON con el tiempo de cada palabra.
 
 ```bash
-git clone https://github.com/inematds/claude-edita-seu-video
+git clone https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video
 cd claude-edita-seu-video
 python3 -m unittest discover -s tests        # 13 pruebas
 ```
@@ -113,4 +113,4 @@ xdg-open ferramentas/revisao.html   # o abre el archivo en el navegador
 
 ## Licencia
 
-MIT. Proyectos y cursos gratuitos: https://inema.club
+MIT. Proyectos y cursos gratuitos: https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video

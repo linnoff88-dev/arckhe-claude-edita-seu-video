@@ -7,7 +7,7 @@ SRT/VTT/JSON do Whisper, a linha de comando de ponta a ponta, a página de revis
 camadas no filtro e uma imagem gerada de verdade pelo ffmpeg).
 
 ## 2. Corte de pausas num vídeo de verdade
-Vídeo de avatar de 3 minutos de um explicativo do INEMA, com a transcrição com tempo por palavra que o próprio
+Vídeo de avatar de 3 minutos de um explicativo do ARCKHÉ AI, com a transcrição com tempo por palavra que o próprio
 motor de vídeo gerou:
 
 ```
@@ -28,6 +28,6 @@ com áudio e textura de papel (`--textura`): saiu 640×360, áudio preservado.
 ![antes e depois](img/acabamento-antes-depois.jpg)
 
 ## 4. O jeito de editar
-Os vídeos do INEMA já são montados assim: o Claude escreve o roteiro, monta as cenas em código, sincroniza tudo
+Os vídeos do ARCKHÉ AI já são montados assim: o Claude escreve o roteiro, monta as cenas em código, sincroniza tudo
 com a transcrição da fala, confere quadro a quadro e segue regras escritas que crescem a cada vídeo. O vídeo que
 explica este kit está sendo montado desse jeito.

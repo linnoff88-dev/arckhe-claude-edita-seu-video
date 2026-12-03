@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Primeiros 60S — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>02 Primeiros 60S</h1><p>ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/docs/">Docs</a></div>
+<div class="wrap">
+<p>Editar o vídeo inteiro na primeira tentativa gasta tempo (e crédito) num resultado que ainda não é o seu.</p>
+<p>Trave o estilo num minuto, em 2 ou 3 rodadas, e só depois faça o resto.</p>
+<p><strong>Dica de gravação:</strong> enquanto grava, quando quiser dar uma ordem para a edição, diga <strong>"comando"</strong>, a ordem, e</p>
+<p><strong>"comando"</strong> de novo. Ex.: "comando: corta essa frase, ficou ruim, comando". O kit acha essas falas</p>
+<p>(<code>ferramentas/comandos.py</code>) e o Claude obedece e tira a fala do vídeo.</p>
+<p>Cole no Claude Code:</p>
+<pre>
+Meu bruto está em bruto/. Siga estilo/meu-estilo.md.
+0. Se a voz tem ruído, limpe a voz primeiro (passo 0).
+1. Transcreva o áudio com tempo por palavra (Whisper local) e grave transcricao.json.
+2. Rode: python3 ferramentas/comandos.py transcricao.json  — e me mostre as ordens que eu falei.
+3. Monte SÓ os primeiros 60 segundos:
+   - corte pausas e repetições (python3 ferramentas/cortes.py transcricao.json --tirar-comandos --pausa 0.7);
+   - obedeça as ordens faladas;
+   - ponha os gráficos e textos que o meu estilo pede, ligados ao que eu estou falando naquele momento.
+4. Mostre tudo o que você cortou: as palavras antes, as cortadas e as depois, com o tempo.
+   Eu digo &quot;põe de volta&quot; no que eu quiser manter.
+5. Me entregue o arquivo e uma lista do que você fez em cada trecho (tempo → o quê).
+Não faça o vídeo inteiro. Não gaste crédito ainda. Espere as minhas notas.
+</pre>
+<p><strong>Depois:</strong> assista e responda com o que não ficou do seu jeito ("corta aqui", "texto menor", "gráfico mais cedo").</p>
+<p>Conte com 2 ou 3 rodadas. Quando gostar, peça: "grave o que mudou em estilo/meu-estilo.md".</p>
+<h2>Gráficos animados de uma biblioteca</h2>
+<p>Gráfico feito em código não gasta crédito, e o que fica bom vira modelo para o próximo vídeo.</p>
+<pre>
+Faça os gráficos deste trecho no meu estilo.
+1. Olhe primeiro em graficos/. Reaproveite um modelo quando o formato servir: lista, fluxo, checklist,
+   antes e depois, comparação, conversa, calendário, cronômetro.
+2. Só coisas reais: telas reais do produto e marcas reais.
+3. Um gráfico, uma ideia. Poucas palavras. Letra grande.
+4. Cada gráfico entra na palavra que ele explica.
+5. Mostre uma imagem parada de cada gráfico antes de renderizar o vídeo.
+6. No fim, guarde cada gráfico novo em graficos/&lt;nome&gt;/, com nome claro.
+</pre>
+<p><strong>A regra:</strong> edite 60 segundos primeiro. Depois o resto.</p>
+<p><strong>O que dá errado:</strong> pedir o vídeo inteiro de uma vez. Uma escolha de estilo errada fica errada no vídeo todo.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/">arckhe-claude-edita-seu-video</a></div>
+</body>
+</html>
