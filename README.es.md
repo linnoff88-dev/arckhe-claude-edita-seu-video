@@ -1,6 +1,6 @@
 # Claude edita tu video
 
-[![Claude edita tu video](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/es/)
+[![Claude edita tu video](https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/)](https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
