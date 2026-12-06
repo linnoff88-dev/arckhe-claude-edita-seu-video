@@ -113,4 +113,4 @@ xdg-open ferramentas/revisao.html   # ou abra o arquivo no navegador
 
 ## License
 
-MIT. Free projects and courses: https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video
+MIT. Free projects and courses: https://linnoff88-dev.github.io/arckhe-claude-edita-seu-video/
